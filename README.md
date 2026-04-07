@@ -1,1 +1,2 @@
 Borislava Grigorova
+grigorob@oregonstate.edu
